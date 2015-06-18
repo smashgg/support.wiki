@@ -1,5 +1,5 @@
 
-#Payments#
+##Payments##
 We support accepting payments through PayPal and Stripe.      
 
 ####PayPal####
