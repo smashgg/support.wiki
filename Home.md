@@ -14,4 +14,4 @@ All Stripe payments will incur a 2.9% + $.30 fee.
 
 ####Processing Fee####
 
-You may also set your own processing fee.  This is a fee paid by attendees to cover the payment fees charged by PayPal and Stripe.  It is set as a percentage of the total. 
+>You may also set your own processing fee.  This is a fee paid by attendees to cover the payment fees charged by >PayPal and Stripe.  It is set as a percentage of the total. 
