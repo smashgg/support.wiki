@@ -1,6 +1,6 @@
 
 #Payments#
-We support accepting payments through both PayPal and Stripe.      
+We support accepting payments through PayPal and Stripe.      
 
 ####PayPal####
 You may use a personal PayPal account to accept payment from attendees who also have a PayPal account.  A PayPal business account is required to accept credit card payments from attendees who do not have a PayPal account.
