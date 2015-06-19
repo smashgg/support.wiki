@@ -1,4 +1,4 @@
-
+![](https://cloud.githubusercontent.com/assets/12819715/8245133/ce012ab2-15de-11e5-84ae-b6a331921803.png)
 ##Payments##
 We support accepting payments through PayPal and Stripe.      
 
