@@ -1,4 +1,11 @@
 ![](https://cloud.githubusercontent.com/assets/12819715/8245133/ce012ab2-15de-11e5-84ae-b6a331921803.png)
+##Tournament Details##
+Some things to note in this section:
+* You may change the tournament name which will also change the URL
+* There is a check box to notify all admins whenever a new attendee registers
+* Formatting for the details box is done using [Markdown](https://help.github.com/articles/markdown-basics/)
+* Make sure you upload both a profile and banner image for the tournament
+
 ##Payments##
 We support accepting payments through PayPal and Stripe.      
 
