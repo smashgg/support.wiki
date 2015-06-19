@@ -4,6 +4,7 @@ Before you do so for the first time though please take a moment to read the guid
 
 #What should I include in a ticket?#
 Please tell us all of the following in your ticket
+
     1. A numbered list of how to reproduce the bug
  
     2. The browser and operating system you are using
