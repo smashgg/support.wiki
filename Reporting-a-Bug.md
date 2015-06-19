@@ -1,7 +1,7 @@
 If you encounter an issue with smash.gg you are welcome to [submit a bug report.](https://github.com/smashgg/support/issues/new)
 
 ##What should I include in a ticket?##
-Please tell us all of the following in your ticket
+Please tell us all of the following in your ticket:
 
     1. A numbered list of steps to reproduce the bug
  
