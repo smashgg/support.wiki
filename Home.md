@@ -1,4 +1,13 @@
 ![](https://cloud.githubusercontent.com/assets/12819715/8245133/ce012ab2-15de-11e5-84ae-b6a331921803.png)
+
+Welcome to the smash.gg wiki! Here you will find everything you need to know about running your tournament on smash.gg.  
+##Table of contents:##
+
+1. [Tournament Details]
+1. Link
+1. Link
+
+
 ##Tournament Details##
 Some things to note in this section:
 * You may change the tournament name which will also change the URL
