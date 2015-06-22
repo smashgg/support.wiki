@@ -3,8 +3,8 @@
 Welcome to the smash.gg wiki! Here you will find everything you need to know about running your tournament on smash.gg.  
 ##Table of contents:##
 
-1. [Tournament Details]
-1. Link
+1. [Tournament Details](https://github.com/smashgg/support/wiki#tournament-details)
+1. [Payments](https://github.com/smashgg/support/wiki#payments)
 1. Link
 
 
