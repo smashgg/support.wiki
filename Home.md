@@ -5,7 +5,8 @@ Welcome to the smash.gg wiki! Here you will find everything you need to know abo
 
 1. [Tournament Details](https://github.com/smashgg/support/wiki#tournament-details)
 1. [Payments](https://github.com/smashgg/support/wiki#payments)
-1. Link
+1. [Event Setup](https://github.com/smashgg/support/wiki#event-setup)
+
 
 
 ##Tournament Details##
@@ -33,3 +34,14 @@ All Stripe payments will incur a 2.9% + $.30 fee.
 You may also set your own processing fee.  This is a fee paid by attendees to cover the payment fees charged by PayPal and Stripe.  It is set as a percentage of the total. 
 
 ##Event Setup##
+Each event (Melee singles, Melee doubles) needs to be set up in the settings page.  
+
+####Phases####
+The first step is to create each phase of the event. For example, pools would be one phase, and final bracket another.  Create the phases first and then configure each one.  Be sure to give each phase a name and order them correctly.  
+
+Configuring a phase allows you to select between round robin and double elimination, as well as the number of pools and number of players progressing per pool. You can choose for players to progress into the next phase automatically and can also choose for losers to progress into a consolation bracket. For the first phase (pools for example) you need to click the "select individual entrants" box and choose who will be in the phase. For final bracket choose one pool and one player progressing.
+
+####Stations####
+You can add stations and number of setups per station.  This allows you to assign matches to stations using the queue page while the tournament is running.
+
+####Waves####
