@@ -3,7 +3,7 @@ If you encounter an issue with smash.gg please [submit a bug report.](https://gi
 ##What should I include in a ticket?##
 Please tell us all of the following in your ticket:
 
-    1. A numbered list of steps to reproduce the bug
+    1. A list of steps to reproduce the bug
  
     2. The browser and operating system you are using
 
