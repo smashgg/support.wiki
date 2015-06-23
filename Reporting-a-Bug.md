@@ -1,5 +1,7 @@
 If you encounter an issue with smash.gg please [submit a bug report.](https://github.com/smashgg/support/issues/new)
 
+If you have a general question or comment please contact tournaments@smash.gg.
+
 ##What should I include in a ticket?##
 Please tell us all of the following in your ticket:
 
