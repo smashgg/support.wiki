@@ -48,4 +48,10 @@ You can add stations and number of setups per station.  This allows you to assig
 You may create multiple waves for your tournament. Assign a pool to a wave by clicking edit on the right side of the pools list. You will also be able to sort by pool in the queue page.  
 
 ####Seeding####
+The seeding page lets you manage seeding for all pools and brackets and reflects your changes on the bracket in real time.  
+* The seeding lists are drag-and-drop. You can drag-and-drop between pools in the "All Pools" view.
+* The panel on the right slides out to be full screen.  This is the easiest way to seed large numbers of attendees.
+* View an individual pool or bracket to see seeding changes as you make them.
+* At the top you can choose to show seed number by pool or overall
+* You can display additional information such as region or ranking for each attendee
 
