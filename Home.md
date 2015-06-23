@@ -54,4 +54,5 @@ The seeding page lets you manage seeding for all pools and brackets and reflects
 * View an individual pool or bracket to see seeding changes as you make them.
 * At the top you can choose to show seed number by pool or overall
 * You can display additional information such as region or ranking for each attendee
+* Be sure to save your changes
 
