@@ -1,4 +1,4 @@
-![](https://cloud.githubusercontent.com/assets/12819715/8245133/ce012ab2-15de-11e5-84ae-b6a331921803.png)
+![](https://cloud.githubusercontent.com/assets/12819715/8296077/92b8f488-1900-11e5-820a-1e101a579014.png)
 
 Welcome to the smash.gg wiki! Here you will find everything you need to know about running your tournament on smash.gg.  
 ##Table of contents:##
