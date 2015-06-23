@@ -42,6 +42,10 @@ The first step is to create each phase of the event. For example, pools would be
 Configuring a phase allows you to select between round robin and double elimination, as well as the number of pools and number of players progressing per pool. You can choose for players to progress into the next phase automatically and can also choose for losers to progress into a consolation bracket. For the first phase (pools for example) you need to click the "select individual entrants" box and choose who will be in the phase. For final bracket choose one pool and one player progressing.
 
 ####Stations####
-You can add stations and number of setups per station.  This allows you to assign matches to stations using the queue page while the tournament is running.
+You can add stations and number of setups per station.  This allows you to assign matches to stations using the queue page.
 
 ####Waves####
+You may create multiple waves for your tournament. Assign a pool to a wave by clicking edit on the right side of the pools list. You will also be able to sort by pool in the queue page.  
+
+####Seeding####
+
