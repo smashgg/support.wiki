@@ -1,4 +1,4 @@
-
+##Quick Navigation##
 
 | **About smash.gg** | **Attending a Tournament** | **Running a Tournament** | **Running a Tournament** |
 |:------------------:|:--------------------------:|:------------------------:|:------------------------:|
