@@ -1,4 +1,4 @@
-##Payments##
+
 
 [What is the processing fee?](www.google.com)
 
