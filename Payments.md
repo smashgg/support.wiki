@@ -7,4 +7,4 @@
 - [Changing your currency](https://github.com/smashgg/support/wiki/Payments)
 - [Does smash.gg support at the door registration?](https://github.com/smashgg/support/wiki/Payments)
 
-[Comparing payment options](https://github.com/smashgg/support/readme.md)
+[Comparing payment options](https://github.com/smashgg/support/blob/master/README.md)
