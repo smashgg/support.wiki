@@ -1,1 +1,1 @@
-[Home](github.com/smash.gg/support/wiki)
+[Home](https://github.com/smashgg/support/wiki)
