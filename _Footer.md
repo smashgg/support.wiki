@@ -1,1 +1,1 @@
-[Home](https://github.com/smashgg/support/wiki)
+[Home](https://github.com/smashgg/support/wiki) | [Payments](https://github.com/smashgg/support/wiki)
