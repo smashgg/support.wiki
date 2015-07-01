@@ -1,1 +1,0 @@
-https://github.com/smashgg/support/blob/master/README.md
