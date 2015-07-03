@@ -1,7 +1,7 @@
 **Running a Tournament**
 
 **[[Payments]]**
-* [[Compare Payment Options]]  
+* [[Comparing Payment Options]]  
 * [[Setting up PayPal]]  
 * [[Setting up Stripe]]  
 * [[What is the processing fee]]  
