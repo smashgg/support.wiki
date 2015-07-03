@@ -1,4 +1,4 @@
-**Running a Tournament**
+**[[Running a Tournament]]**
 
 **[[Payments]]**
 * [[Comparing Payment Options]]  
