@@ -1,1 +1,1 @@
-the processing fee
+PayPal and Stripe [charge a fee](https://github.com/smashgg/support/wiki/Comparing-Payment-Options) to process credit card payments.  Every time an attendee registers for your tournament this fee will come out of the registration fee you receive.  In order to offset this fee we allow tournament organizers to charge their own processing fee.  
