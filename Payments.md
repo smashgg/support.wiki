@@ -1,5 +1,13 @@
 
 
+
+
+####How to change payment options####
+
+**1. Go to the admin page of your tournament**
+![]()
+
+
 - [Comparing payment options](https://github.com/smashgg/support/wiki/Payments)
 - [Setting up PayPal](https://github.com/smashgg/support/wiki/Payments)
 - [Setting up Stripe](https://github.com/smashgg/support/wiki/Payments)
