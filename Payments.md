@@ -1,8 +1,10 @@
 ####How does payment processing work?####
 
-####How much does it cost to run my tournament on smash.gg?####
+####How much does it cost to run my tournament on smash.gg?
+ 
+Smash.gg is completely free for both tournament organizers and attendees.  We do not charge any fees or take a cut of registration payments.  
 
-####How to change payment options####
+####How to change payment options for your tournament####
 
 **1. Go to the admin page of your tournament**   
 ![](https://cloud.githubusercontent.com/assets/12819715/8503234/8315a78e-2179-11e5-9a2d-0b011a592781.png)
