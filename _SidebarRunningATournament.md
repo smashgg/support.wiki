@@ -1,4 +1,4 @@
-##[[Home]]##  > **[[Running a Tournament]]**
+**[[Home]]** > **[[Running a Tournament]]**
 
 **[[Payments]]**
 * [[Comparing Payment Options]]  
