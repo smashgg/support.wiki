@@ -8,3 +8,8 @@
 |     Link           |        Link                |            Link          |       Link               |
 | -                  |   -                        |        -                 |        -                 |
 
+
+##Contact Us or report a bug##
+
+
+Report a bug [here.](https://github.com/smashgg/support/wiki/Reporting-a-Bug)
