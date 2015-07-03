@@ -19,10 +19,9 @@ Once logged in, you will be able to see the admin tab on your tournament's home 
 
 ####Detailed payments topics####
 
-- [Comparing payment options](https://github.com/smashgg/support/wiki/Comparing-Payment-Options)
-- [Setting up PayPal](https://github.com/smashgg/support/wiki/Payments)
-- [Setting up Stripe](https://github.com/smashgg/support/wiki/Payments)
-- [What is the processing fee?](https://github.com/smashgg/support/wiki/Payments)
-- [Changing your currency](https://github.com/smashgg/support/wiki/Payments)
-- [Does smash.gg support at the door registration?](https://github.com/smashgg/support/wiki/Payments)
+* [[Comparing Payment Options]]  
+* [[Setting up PayPal]]  
+* [[Setting up Stripe]]  
+* [[What is the processing fee?]]  
+* [[Does smash.gg support at the door registration?]]  
 
