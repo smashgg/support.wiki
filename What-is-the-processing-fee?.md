@@ -10,5 +10,15 @@ Once logged in, you will be able to see the admin tab on your tournament's home 
 
 **2. Change the fee at the bottom of the payments page**  
 
+The fee is a percentage, so just enter 5 if you'd like the fee to be 5%.
 
 ![](https://cloud.githubusercontent.com/assets/12819715/8505559/e8368246-21a6-11e5-9b84-39272027bdd8.png)
+
+**3. Save to finish**  
+
+Once you have entered your fee be sure to click **Save** to save your changes.  Here is what the fee will look like when an attendee is registering.
+
+![](https://cloud.githubusercontent.com/assets/12819715/8505613/a115d6f8-21a8-11e5-90a1-deaf8dbd4c59.png)
+
+
+
