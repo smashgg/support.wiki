@@ -6,7 +6,7 @@
 |:------------------:|:--------------------------:|:------------------------:|:------------------------:|
 |        -           |                           -|     -                    |    -                     |
 |     Link           |        Link                |            Link          |       Link               |
-|An overview of smash.gg and who we are|   -                        |        -                 |A step-by-step guide to running your tournament on smash.gg|
+|An overview of smash.gg and who we are|Your account settings and profile|Registering for and attending a tournament|A step-by-step guide to running your tournament on smash.gg|
 
 
 ##Contact us or report a bug##
