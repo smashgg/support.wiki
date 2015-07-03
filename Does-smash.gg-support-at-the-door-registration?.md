@@ -1,0 +1,1 @@
+At the present time we do not support registrations at the door.  This is a feature that we are looking to add in the future and is in the pipeline.  Currently, all attendees must register and pay online through [PayPal or Stripe](https://github.com/smashgg/support/wiki/Comparing-Payment-Options).  
