@@ -6,6 +6,10 @@ If you haven't already, [set up a Premier or Business account with PayPal](https
 
 **2. Go to the payments section of the tournament admin**  
 
-Once logged in, you will be able to see the admin tab on your tournament's home page  
+Once logged in, you will be able to see the admin tab on your tournament's home page.  
 
 ![](https://cloud.githubusercontent.com/assets/12819715/8503257/0b815afa-217a-11e5-9fd1-8034c20ccc1e.png)
+
+**3. Click "Enable" under the PayPal section**
+
+Login to your PayPal account in the window that pops up.  That's it!  You're now ready to accept registration fees through PayPal.  
