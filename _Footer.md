@@ -1,1 +1,1 @@
-[[Home]]  **|**  [About smash.gg](https://github.com/smashgg/support/wiki)  **|**  [Manage My Account](https://github.com/smashgg/support/wiki)  **|**  [Attending a Tournament](https://github.com/smashgg/support/wiki)  **|**  [[Running a Tournament]]
+[[Home]] **|** [[About smash.gg]] **|** [[Manage My Account]] **|** [[Attending a Tournament]] **|** [[Running a Tournament]]
