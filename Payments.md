@@ -1,7 +1,6 @@
 ####How does payment processing work?####
 
-Smash.gg allows you to collect all of your registration and venue fees 
-
+Smash.gg allows you to collect all of your venue and event fees from attendees as they register.  To do this you will need to use a supported payment processor.  Please see the other topics below for a step-by-step guide to collecting payments for your tournament.  
 
 ####How much does it cost to run my tournament on smash.gg?####
 
