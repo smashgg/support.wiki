@@ -1,4 +1,4 @@
-###How to use PayPal for credit card processing###
+##How to use PayPal for credit card processing##
 
 **1. Set up a Premier or Business PayPal account**
 
