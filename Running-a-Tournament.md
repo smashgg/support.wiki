@@ -1,0 +1,1 @@
+Ready to run your tournament?  Everything you need to know can be found here.
