@@ -19,7 +19,7 @@ Once logged in, you will be able to see the admin tab on your tournament's home 
 
 ####Detailed payments topics####
 
-- [Comparing payment options](https://github.com/smashgg/support/wiki/Payments)
+- [Comparing payment options](https://github.com/smashgg/support/wiki/Comparing-Payment-Options)
 - [Setting up PayPal](https://github.com/smashgg/support/wiki/Payments)
 - [Setting up Stripe](https://github.com/smashgg/support/wiki/Payments)
 - [What is the processing fee?](https://github.com/smashgg/support/wiki/Payments)
