@@ -8,5 +8,8 @@
 
 * Funds are deposited into your PayPal account immediately after a purchase is completed, although it may take a few days for the funds to show in your bank account.
 
-
 ###Stripe###
+
+* Attendees are not redirected to complete their purchase.  A simple pop up will appear and attendees will be prompted to enter their email address and credit card information.  
+![](https://cloud.githubusercontent.com/assets/12819715/8505181/6e45ebca-219c-11e5-8523-b063ee4774f4.png)
+
