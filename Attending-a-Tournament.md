@@ -1,0 +1,1 @@
+Here you can find any information you need on attending a tournament.
