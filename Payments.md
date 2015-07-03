@@ -1,12 +1,14 @@
+####How does payment processing work?####
 
-
-
+####How much does it cost to run my tournament on smash.gg?####
 
 ####How to change payment options####
 
-**1. Go to the admin page of your tournament**
-![]()
+**1. Go to the admin page of your tournament**   
+![](https://cloud.githubusercontent.com/assets/12819715/8503234/8315a78e-2179-11e5-9a2d-0b011a592781.png)
 
+**2. Go to the payments section**  
+![](https://cloud.githubusercontent.com/assets/12819715/8503257/0b815afa-217a-11e5-9fd1-8034c20ccc1e.png)
 
 - [Comparing payment options](https://github.com/smashgg/support/wiki/Payments)
 - [Setting up PayPal](https://github.com/smashgg/support/wiki/Payments)
