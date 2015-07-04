@@ -8,4 +8,4 @@ To report a bug or suggest an improvement: [[Reporting a Bug]]
 For general questions and comments, or for business inquiries: hello@smash.gg
 
 ####Twitter####
-Follow and chat with us on Twitter: @smashgg
+Follow and chat with us on Twitter: [@smashgg](https://twitter.com/smashgg)
