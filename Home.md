@@ -10,6 +10,6 @@
 
 
 ##Contact us or report a bug##
-Please see our [[Contact Us]]
+If you'd like to get in touch with us please see our [[Contact Us]] page.
 
-Report a bug [here.](https://github.com/smashgg/support/wiki/Reporting-a-Bug)
+Found a bug? Please report it [here.](https://github.com/smashgg/support/wiki/Reporting-a-Bug)
