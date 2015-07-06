@@ -1,1 +1,1 @@
-The details page is where you will change change the basics of your tournament.  Name, URL, images, contact information, and social media links are all found here.  
+The details page is where you can change the basic information for  tournament.  Name, URL, images, contact information, and social media links are all found here.  
