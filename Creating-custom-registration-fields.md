@@ -1,3 +1,3 @@
-
+When registering for your tournament, attendees will pay the venue fee and choose which events to register and pay the entry fee for. Additionally, you can create other custom registration fields.  These can be required or optional and can be anything from asking where an attendee is from, to asking for volunteers to bring CRTs, to giving out free merchandise to the first registrants.
 
 ####How do I add custom registration fields?####
