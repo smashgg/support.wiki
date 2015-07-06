@@ -3,7 +3,7 @@ Ready to run your tournament?  Everything you need to know can be found here.
 ####[[Registration]]####
 * [[Creating custom registration details]]
 * [[Registration caps, venue and event fees]]
-* [[Creating custom fields]]
+* [[Creating custom registration fields]]
 * [[Attendee Agreements]]
 * [[Attendee Management]]
 
