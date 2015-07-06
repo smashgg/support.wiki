@@ -15,6 +15,7 @@ Once logged in, you will be able to see the admin tab on your tournament's home 
 ![](https://cloud.githubusercontent.com/assets/12819715/8503234/8315a78e-2179-11e5-9a2d-0b011a592781.png)
 
 **2. Go to the payments section**  
+
 ![](https://cloud.githubusercontent.com/assets/12819715/8503257/0b815afa-217a-11e5-9fd1-8034c20ccc1e.png)
 
 ####Detailed payments topics####
