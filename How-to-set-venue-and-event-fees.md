@@ -4,7 +4,7 @@ Once logged in, you will be able to see the admin tab on your tournament's home 
 
 ![](https://cloud.githubusercontent.com/assets/12819715/8519101/48a2fab4-238d-11e5-9bf3-4cc89b080bf9.png)
 
-**2. Click on the Venue or Event fee to change it**
+**2. Click on the Venue or Event to change it**
 
 Under registration fields you will see the venue fee and any events you have created for your tournament.  Clicking on an event will allow you to change the name and registration fee for the event.  
 
