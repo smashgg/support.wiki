@@ -1,3 +1,5 @@
+##How do I set a registration cap or change venue and event fees?##
+
 **1. Go to the registration settings page in the tournament admin**
 
 Once logged in, you will be able to see the admin tab on your tournament's home page.
