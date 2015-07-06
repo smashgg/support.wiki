@@ -3,4 +3,8 @@ The details page is where you can change the basic information for your tourname
 **There are a few things in the tournament details section that we'd like to point out:**
 * You may change the name of your tournament, doing so will also change the URL
 * You can choose whether to publicly display the attendee list and the attendee seeding
+* You can have an email sent to tournament admins whenever a new attendee registers
+* You can embed a youtube video at the top of the tournament home page
 * Use [markdown](https://help.github.com/articles/markdown-basics/) to format the tournament description, getting there, prizes, and rules sections
+* Contact information you give will be publicly listed on the tournament's home page
+* Be sure to upload both a profile and banner image
