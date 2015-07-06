@@ -3,7 +3,7 @@
 **[[Registration]]**
 * [[Creating custom registration details]]
 * [[Registration caps, venue and event fees]]
-* [[Creating custom fields]]
+* [[Creating custom registration fields]]
 * [[Attendee Agreements]]
 * [[Attendee Management]]
 
