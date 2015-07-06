@@ -2,7 +2,6 @@
 
 **[[Payments]]**
 * [[Comparing Payment Options]]  
-* [[Setting up PayPal]]  
-* [[Setting up Stripe]]  
+* [[How to accept credit cards]]  
 * [[What is the processing fee?]]  
 * [[Does smash.gg support at the door registration?]]  
