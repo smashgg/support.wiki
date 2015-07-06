@@ -13,8 +13,7 @@ Once logged in, you will be able to see the admin tab on your tournament's home 
 
 ####Detailed Registration Topics####
 * [[Creating custom registration details]]
-* [[How to set venue and event fees]]
-* [[How to set registration caps]]
+* [[Registration caps, venue and event fees]]
 * [[Creating custom fields]]
 * [[Attendee Agreements]]
 * [[Attendee Management]]
