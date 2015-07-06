@@ -8,4 +8,4 @@ them as paid.
 
 **To remove an attendee:** simply click the red X next to their name.
 
-**To edit an attendee:** click the wrench symbol next to their name.  You will be able to change their gamertag, prefix, phone number, and their registration settings.  
+**To edit an attendee:** click the wrench symbol next to their name.  You will be able to change their gamertag, prefix, phone number, and their registration settings. You can also change whether the attendee has paid or not. 
