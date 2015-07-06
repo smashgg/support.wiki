@@ -5,7 +5,7 @@ The **Attendees** page allows you to manage attendees who have registered for yo
 You will be prompted to enter their gamertag, phone number, choose the events they will enter, and can mark 
 them as paid.
 
-* **To remove an attendee:** simply click the red X next to their name.
+* **To remove an attendee:** simply click the red X next to the attendee's name.
 
 * **To edit an attendee:** click the wrench symbol next to their name.  You will be able to change their gamertag, prefix, phone number, and their registration settings. You can also change whether the attendee has paid or not. 
 
