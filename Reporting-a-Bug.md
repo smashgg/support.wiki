@@ -1,6 +1,6 @@
 Our team is always working to provide the best possible Smash experience and we can't do that without feedback from you!  Please email us if you'd like to report a bug, request a feature, or just let us know how we're doing.
 
-**Bug reports: <a href=mailto:bugs@smash.gg?subject=BugReport>bugs@smash.gg</a>**
+**Bug reports: <a href="mailto:bugs@smash.gg?subject=BugReport">bugs@smash.gg</a>**
 
 **Everything else: <a href="mailto:hello@smash.gg&subject=User Feedback">hello@smash.gg</A>**
 
