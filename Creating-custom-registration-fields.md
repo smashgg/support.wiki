@@ -19,4 +19,5 @@ You will be able to set a name, description, and whether or not this field will 
 * Number - accepts a number from attendees.  If you make this a required field it will not accept an input of 0. It will look like this when registering:  
 ![](https://cloud.githubusercontent.com/assets/12819715/8536336/f9eae3d4-240c-11e5-9750-6bb481a4d632.png)
 
-* Multiple Choice - 
+* Multiple Choice - will give several options for attendees to choose from.  You can choose to allow multiple selections or just one.  If there are four choices or more this will appear as a drop down menu.  It will look like this when registering: 
+![](https://cloud.githubusercontent.com/assets/12819715/8550066/85251b3a-248b-11e5-838f-f7098befa6e3.png)
