@@ -7,3 +7,11 @@ When registering for your tournament, attendees will pay the venue fee and choos
 Once logged in, you will be able to see the admin tab on your tournament's home page.
 
 ![](https://cloud.githubusercontent.com/assets/12819715/8519101/48a2fab4-238d-11e5-9bf3-4cc89b080bf9.png)
+
+**2. In the Custom Fields section click "Add Custom Field"**
+
+You will be able to set a name, description, and whether or not this field will be required.  There are four types of custom field:
+* Checkbox - 
+* Text -
+* Number -
+* Multiple Choice -
