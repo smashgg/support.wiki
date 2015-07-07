@@ -1,4 +1,4 @@
-When registering for your tournament, attendees will pay the venue fee and choose which events to register and pay the entry fee for. Additionally, you can create other custom registration fields which will be listed below **Events**.  These can be required or optional and can be anything from asking where an attendee is from, to asking for volunteers to bring CRTs, to giving out free merchandise to the first registrants.
+When registering for your tournament, attendees will pay the venue fee and choose which events to register and pay the entry fee for.  Additionally, you can create other custom registration fields which will be listed below **Events**.  These can be required or optional and can be anything from asking where an attendee is from, to asking for volunteers to bring CRTs, to giving out free merchandise to the first registrants.
 
 ####How do I add custom registration fields?####
 
@@ -11,7 +11,12 @@ Once logged in, you will be able to see the admin tab on your tournament's home 
 **2. In the Custom Fields section click "Add Custom Field"**
 
 You will be able to set a name, description, and whether or not this field will be required.  There are four types of custom field:
-* Checkbox - 
-* Text -
-* Number -
+* Checkbox - a simple checkbox that will give attendees one option.  If required the checkbox will be checked and cannot be changed.  It will look like this when registering:   
+![](https://cloud.githubusercontent.com/assets/12819715/8536245/fb7a6914-240b-11e5-8c71-167c447b257b.png)
+
+* Text - will allow attendees to type their response.  It will look like this when registering:
+![](https://cloud.githubusercontent.com/assets/12819715/8536307/83363806-240c-11e5-80e2-7b59155644b4.png)  
+* Number - accepts a number from attendees.  If you make this a required field it will not accept an input of 0. It will look like this when registering:  
+![](https://cloud.githubusercontent.com/assets/12819715/8536336/f9eae3d4-240c-11e5-9750-6bb481a4d632.png)
+
 * Multiple Choice -
