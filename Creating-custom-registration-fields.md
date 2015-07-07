@@ -19,4 +19,4 @@ You will be able to set a name, description, and whether or not this field will 
 * Number - accepts a number from attendees.  If you make this a required field it will not accept an input of 0. It will look like this when registering:  
 ![](https://cloud.githubusercontent.com/assets/12819715/8536336/f9eae3d4-240c-11e5-9750-6bb481a4d632.png)
 
-* Multiple Choice -
+* Multiple Choice - 
