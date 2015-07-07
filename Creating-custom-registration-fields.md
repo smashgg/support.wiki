@@ -23,4 +23,6 @@ You will be able to set a name, description, and whether or not this field will 
 * **Multiple Choice** - will give several options for attendees to choose from.  You can choose to allow multiple selections or just one.  If there are four choices or more this will appear as a drop down menu.  It will look like this when registering: 
 ![](https://cloud.githubusercontent.com/assets/12819715/8550066/85251b3a-248b-11e5-838f-f7098befa6e3.png)
 
-**3. Registration Examples**
+**3. Save to finish**
+
+Once you have created your custom registration fields be sure to click **Save** to save your changes.
