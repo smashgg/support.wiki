@@ -15,3 +15,5 @@
 * [[What is the processing fee?]]  
 * [[Does smash.gg support at the door registration?]]  
 
+**[[Event Setup]]**
+
