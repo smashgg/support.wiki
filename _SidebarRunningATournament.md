@@ -1,5 +1,7 @@
 **[[Home]]** > **[[Running a Tournament]]**
 
+**[[Tournament Details]]**
+
 **[[Registration]]**
 * [[Creating custom registration details]]
 * [[Registration caps, venue and event fees]]
