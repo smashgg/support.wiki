@@ -10,5 +10,5 @@ When you're done making changes, remember to click **Save** in the top right cor
 * The green line shows the cutoff of who will progress from each pool
 * The **Display** drop down menu lets you select other information to show for each attendee, such as region or rank.  
 
-**On the right side of the page** is the full seeding list.  Click the arrows at the top to slide it out into full screen mode.  This makes it easier to manage the seeding for events with many attendees.    
+**On the right side of the page** is the full seeding list.  Click the arrow at the top to slide it out into full screen mode.  This makes it easier to manage the seeding for events with many attendees.    
 ![](https://cloud.githubusercontent.com/assets/12819715/8581330/48b6b7ec-257d-11e5-8971-dabda062aa9c.jpg)
