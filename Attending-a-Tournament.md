@@ -4,3 +4,7 @@ Smash.gg allows tournament organizers to manage registration and collect tournam
 
 * When signing up for doubles, you will not be asked for your teammate's information.  After you have registered you will be able to designate your teammate by clicking **Manage Registration**.  
 
+    ![](https://cloud.githubusercontent.com/assets/12819715/8584720/dc80918c-2596-11e5-8364-b59aff5f587a.jpg)
+
+    Click **Manage** and then select your teammate from the drop down.  Only attendees who are registered and without teammates will be listed in the drop down.
+ 
