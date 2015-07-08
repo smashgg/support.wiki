@@ -1,4 +1,4 @@
-Ready to run your tournament?  Everything you need to know can be found here.
+**Ready to run your tournament?**  Everything you need to know can be found here.
 
 **Want to create a tournament?**  Email tournaments@smash.gg and include the tournament name and the email you used to register for smash.gg.
 
