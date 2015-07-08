@@ -16,4 +16,7 @@
 * [[Does smash.gg support at the door registration?]]  
 
 **[[Event Setup]]**
-
+* [[How to add a custom event]]
+* [[Creating and configuring phases]]
+* [[Waves and Stations]]
+* [[Seeding]]
