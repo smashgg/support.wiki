@@ -6,7 +6,7 @@ The first thing you'll want to do when customizing an event (Melee singles for e
 
 **2. Configure**
 
-To configure a phase click the  ![](https://cloud.githubusercontent.com/assets/12819715/8566272/3fb364a0-251a-11e5-844f-ae63502a02d0.png)  button on the far right of the phase.  You will see this pop-up menu:  
+To configure a phase click large red **Configure** button or click the  ![](https://cloud.githubusercontent.com/assets/12819715/8566272/3fb364a0-251a-11e5-844f-ae63502a02d0.png)  button on the far right of the phase.  You will see this pop-up menu:  
 ![](https://cloud.githubusercontent.com/assets/12819715/8566297/758784f8-251a-11e5-9097-04bdfa00d8c4.png)
 
 * **Pool Type** - choose between round robin and double elimination.  You can have bracket pools or round robin finals if you like.  
