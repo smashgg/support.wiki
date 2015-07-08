@@ -1,4 +1,4 @@
-The seeding page allows you to edit the seeding for an event.  
+The seeding page allows you to edit the seeding for an event.  Simply drag-and-drop to move attendees around.  If you're in the middle of dragging and change your mind, dropping the attendee in an empty area will cancel the process. When you're done making changes, remember to click **Save** in the top right corner of the page.  You may also export seeding lists into a CSV file which can be opened as a spreadsheet.
 
 **Along the top of the page** you can change the phase and, in the case of pools, the pool you're editing.  
 
