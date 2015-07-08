@@ -1,7 +1,7 @@
 ####Tournaments####
 To contact us about your existing tournament or about creating a tournament:  tournaments@smash.gg
 
-To create a tournament please include the name of the tournament and the email you used to register for smash.gg in the initial email. 
+To create a tournament please include the name of the tournament and the email you used to register for smash.gg in your initial email. 
 
 ####Bugs####
 To report a bug or suggest an improvement: [[Reporting a Bug]]
