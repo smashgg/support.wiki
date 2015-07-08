@@ -1,6 +1,6 @@
 The seeding page allows you to edit the seeding for an event.  
 
-Along the top of the page you can change the phase and, in the case of pools, the pool you're editing.  
+**Along the top of the page** you can change the phase and, in the case of pools, the pool you're editing.  
 
 ![](https://cloud.githubusercontent.com/assets/12819715/8579735/9843e690-2573-11e5-9386-5aa0cca37b50.jpg)
 
