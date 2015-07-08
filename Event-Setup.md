@@ -1,5 +1,13 @@
 Event Setup is where you will add or remove events for your tournament.  The standard events we support are Melee and Wii U singles and doubles.  If you'd like to add a different event, please [get in touch with us.](https://github.com/smashgg/support/wiki/How-to-add-a-custom-event) Please see below for detailed topics on configuring events.  
 
+##How do I add events to my tournament?##
+
+**1. Go to the Event Setup section of the tournament admin**  
+
+Once logged in, you will be able to see the admin tab on your tournament's home page.  
+
+![](https://cloud.githubusercontent.com/assets/12819715/8503257/0b815afa-217a-11e5-9fd1-8034c20ccc1e.png)
+
 ####Detailed Event Setup Topics####
 
 * [[How to add a custom event]]
