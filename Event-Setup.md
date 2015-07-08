@@ -8,6 +8,10 @@ Once logged in, you will be able to see the admin tab on your tournament's home 
 
 ![](https://cloud.githubusercontent.com/assets/12819715/8561425/701bef82-24e2-11e5-98de-a68b981c6961.png)
 
+**2. Click "Enable" for the events you want to add to your tournament"**
+
+Once enabled, events will show up individually in the menu on the left hand side.  Click on the individual events to configure them.
+
 ####Detailed Event Setup Topics####
 
 * [[How to add a custom event]]
