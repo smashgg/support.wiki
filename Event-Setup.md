@@ -6,7 +6,7 @@ Event Setup is where you will add or remove events for your tournament.  The sta
 
 Once logged in, you will be able to see the admin tab on your tournament's home page.  
 
-![](https://cloud.githubusercontent.com/assets/12819715/8503257/0b815afa-217a-11e5-9fd1-8034c20ccc1e.png)
+![](https://cloud.githubusercontent.com/assets/12819715/8561425/701bef82-24e2-11e5-98de-a68b981c6961.png)
 
 ####Detailed Event Setup Topics####
 
