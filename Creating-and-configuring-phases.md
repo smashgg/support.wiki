@@ -13,5 +13,6 @@ To configure a phase click the  ![](https://cloud.githubusercontent.com/assets/1
 * **Select Individual Entrants** - For the first phase of your tournament (pools in our example) you need to specify which entrants will be in the phase.  Click the checkbox to open a drop down menu of all of the entrants for this event.  **Note** - Splitting pools into multiple waves is covered here.  Even if you want multiple waves, pools would still be just one phase.
 * **Number of Pools** - Set the number of pools in the phase.  For the final phase, this will be 1.
 * **Progressing per Pool** - Enter how many entrants will progress out of each pool.  For the final phase this will be 1.  
-* **Phase to Progress Into** - What phase will entrants progress to?  In this example pools progresses into the bracket.  Select the phase from the drop down and entrants will automatically be placed into the next phase based on the results.  
+* **Phase to Progress Into** - What phase will entrants progress to?  In this example pools progresses into the bracket.  Select the next phase from the drop down and entrants will automatically be placed into that phase based on the results.  
+* **Losers Consolation Phase** - If you have a consolation bracket select that phase from the drop down.  The losers will automatically be placed into that phase.  This is **not** related to the losers half of a double elimination bracket.  
 
