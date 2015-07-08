@@ -1,4 +1,4 @@
-The seeding page is where you can edit the seeding for an event.  
+The seeding page allows you to edit the seeding for an event.  
 
 Along the top of the page you can change the phase and, in the case of pools, the pool you're editing.  
 
