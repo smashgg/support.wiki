@@ -3,6 +3,8 @@
 **Want to create a tournament?**  Email tournaments@smash.gg and include the tournament name and the email you used to register for smash.gg.
 
 ####[[Tournament Details]]####
+* [[Permissions]]
+* [[Publishing]]
 
 ####[[Registration]]####
 * [[Creating custom registration details]]
