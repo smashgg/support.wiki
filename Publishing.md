@@ -1,4 +1,4 @@
-The Publishing page allows you to decide which parts of your tournament will be visible.  
+The Publishing page allows you to decide which parts of your tournament will be visible to the public.  
 
 ####How do I change what is visible?####
 **1.  Go to the Publishing page of the tournament admin**
@@ -6,3 +6,10 @@ The Publishing page allows you to decide which parts of your tournament will be 
 Once logged in, you will be able to see the admin tab on your tournament's home page.
 
 ![](https://cloud.githubusercontent.com/assets/12819715/8966678/9ef1b06a-3600-11e5-87a1-ac1c8a7d1ae1.jpg)
+
+**2.  Click to toggle publishing settings between visible and hidden**
+* **Tournament Listing** - 
+* **Registration** -
+* **Attendees** - 
+* **Seeding** - 
+* **Bracketing** -
