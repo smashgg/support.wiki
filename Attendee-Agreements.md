@@ -17,7 +17,7 @@ Once logged in, you will be able to see the admin tab on your tournament's home 
 
 Click **Add Attendee Agreement** and choose the file to upload.  **Agreements must be a PDF.** You can add multiple agreements.
 
-![](https://cloud.githubusercontent.com/assets/12819715/8531540/59492886-23e5-11e5-876b-69341f4f91db.png)
+![](https://cloud.githubusercontent.com/assets/12819715/8967869/c5bb3ebc-3607-11e5-91b1-d670868488ad.jpg)
 
 **3. Save to finish**
 
