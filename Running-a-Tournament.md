@@ -4,6 +4,7 @@
 
 ####[[Tournament Details]]####
 * [[Permissions]]
+* [[Publishing]]
 
 ####[[Registration]]####
 * [[Creating custom registration details]]
