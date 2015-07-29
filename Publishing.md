@@ -8,7 +8,7 @@ Once logged in, you will be able to see the admin tab on your tournament's home 
 ![](https://cloud.githubusercontent.com/assets/12819715/8966678/9ef1b06a-3600-11e5-87a1-ac1c8a7d1ae1.jpg)
 
 **2.  Click to toggle publishing settings between visible and hidden**
-* **Tournament Listing** - 
+* **Tournament Listing** - This can be set to Everyone or Admins Only.  Setting it to Everyone will make your tournament publicly visible.  Admins Only will only allow admins to see the tournament, everyone else will get a 404 error when trying to access the page. 
 * **Registration** -
 * **Attendees** - 
 * **Seeding** - 
