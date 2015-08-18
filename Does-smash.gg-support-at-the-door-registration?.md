@@ -1,4 +1,4 @@
-Yes, we do support at-the-door registration.
+Yes, we do support at-the-door registration.  See below to enable online registration with on site payments.  You may also manually add [attendees](https://github.com/smashgg/support/wiki/Attendee-Management) at any time through the admin console.  
 
 ####How do I use at-the-door registration?####
 **1.  Go to the Payments page of the tournament admin**
