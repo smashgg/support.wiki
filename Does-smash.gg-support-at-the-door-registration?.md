@@ -1,1 +1,8 @@
-At the present time we do not support registrations at the door.  This is a feature that we are looking to add in the future and is in the pipeline.  Currently, all attendees must register and pay online through [PayPal or Stripe](https://github.com/smashgg/support/wiki/Comparing-Payment-Options).  
+Yes, we do support at-the-door registration.
+
+####How do I use at-the-door registration?####
+**1.  Go to the Payments page of the tournament admin**
+
+Once logged in, you will be able to see the admin tab on your tournament's home page.
+
+![](https://cloud.githubusercontent.com/assets/12819715/8503257/0b815afa-217a-11e5-9fd1-8034c20ccc1e.png)
