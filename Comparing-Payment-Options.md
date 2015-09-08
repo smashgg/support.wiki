@@ -2,7 +2,7 @@ Our goal is to make it as easy as possible for tournament organizers to collect 
 
 ###Paypal###
 
-* Attendees are redirected to PayPal's website to complete their purchase.  
+* Attendees will see a new PayPal window to complete their purchase.  
 
 * The PayPal processing fee is 2.9% plus $0.30 per transaction in USD ([fees vary by country/currency](https://www.paypal.com/us/webapps/mpp/country-worldwide) and are subject to change at PayPal's discretion).
 
