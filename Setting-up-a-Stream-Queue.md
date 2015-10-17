@@ -1,6 +1,9 @@
 
 
-**1. Add phases** 
+**1. Add Stream** 
+
+The first thing you will need to do is make sure your stream is correctly setup in your tournament.
+
 
 The first thing you'll want to do when customizing an event (Melee singles for example) is to create the phases you'll need.  For example, if your tournament will start with round robin pools followed by a double elimination bracket you'll need two phases.  Give each phase a name and order.  In this example pools would be 1 and the bracket would be 2.  Add all of the phases you'll need before configuring them.  
 
