@@ -2,12 +2,18 @@
 
 **1. Add Stream** 
 
-The first thing you will need to do is make sure your stream is correctly setup in your tournament.
+The first thing you will need to do is make sure your stream is correctly setup in your tournament. In the tournament admin you will find a section named "Waves & Stations".
 
 
-The first thing you'll want to do when customizing an event (Melee singles for example) is to create the phases you'll need.  For example, if your tournament will start with round robin pools followed by a double elimination bracket you'll need two phases.  Give each phase a name and order.  In this example pools would be 1 and the bracket would be 2.  Add all of the phases you'll need before configuring them.  
+![](http://i.imgur.com/pRKt0us.png?1)
 
-**2. Configure**
+In that section you will find a section where you can add your stream. Click "Add Stream" and enter the twitch channel for your stream.
+
+**2. Adding Matches to your queue**
+
+Once you have started your initial phase you can then start adding matches to your stream queue. The best way currently to do this is to go the brackets section of the admin, click edit on any match and the reporting modal will pop up.
+
+
 
 It is best to configure the phases in order.  To configure a phase click large red **Configure** button or click the  ![](https://cloud.githubusercontent.com/assets/12819715/8566272/3fb364a0-251a-11e5-844f-ae63502a02d0.png)  button on the far right of the phase.  You will see this pop-up menu:  
 ![](https://cloud.githubusercontent.com/assets/12819715/8566297/758784f8-251a-11e5-9097-04bdfa00d8c4.png)
