@@ -15,5 +15,6 @@
 
 **Streams**
 - Streams are treated throughout our site the same as stations except you provide a Twitch channel and we use that to embed your stream(s) on the tournaments public page. We are adding more embed providers soon so you will able to add other stream channels soon.
+- Streams are created globally for the tournament and are not unique to any single event. To learn more about assigning matches to the stream read more about it on our [Reporting Page](https://github.com/smashgg/support/wiki/Reporting)
 
 If you haven't assigned Waves and Stations to your pools or brackets read our [Creating and Configuring Phases Page](https://github.com/smashgg/support/wiki/Creating-and-configuring-phases) to learn how.
