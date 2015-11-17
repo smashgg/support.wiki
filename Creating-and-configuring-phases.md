@@ -1,4 +1,4 @@
-This page covers the bracket setup page located in the admin section of your tournament.
+This page covers the "Bracket Setup" page located in the Event Setup section of your tournament's admin.
 
 #### Bracket Setup Overview
 
