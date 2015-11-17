@@ -26,7 +26,7 @@ Bracket setup is organized by event, and for those events you need to establish 
  - **Progressing per Pool:** Number of players per pool that will progress to the next phase
  - **Phase To Progress Into:** Your first phase should select the phase it is progressing into from this dropdown.
  - **Preserve losses from previous phase:** This will keep players that are in losers in the previous phase in losers. Only applicable for Double Elimination -> Double Elimination.
-- If your event has waves you will want to assign your pools to those waves by clicking the "Edit" button on pool. This will bring up a modal that will allow you to assign a wave and station to your pool. If you haven't set up your waves and stations you can find out how to do this at our [Waves and Stations Page]()
+- If your event has waves you will want to assign your pools to those waves by clicking the "Edit" button on pool. This will bring up a modal that will allow you to assign a wave and station to your pool. If you haven't set up your waves and stations you can find out how to do this at our [Waves and Stations Page](https://github.com/smashgg/support/wiki/Waves-and-Stations)
 
 Any questions on progressions and seeding of events and phases can be directed to hello@smash.gg or answered on our [Seeding Page](https://github.com/smashgg/support/wiki/Seeding)
 
