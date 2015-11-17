@@ -1,6 +1,8 @@
 This page will cover the "Waves and Stations" page located in the Events section of your tournament admin.
 
-- Create waves and streams for your tournament and stations for your events. If stations are being used for multiple events (i.e. Melee Singles and Melee Doubles) create the stations at the tournament level.
+#### Waves, Stations and Streams
+
+- You create waves and streams for your tournament and stations for your events. If stations are being used for multiple events (i.e. Melee Singles and Melee Doubles) create the stations at the tournament level.
 
 **Waves**
 - Your waves are created at the tournament level, so each one of these waves are for the tournament as a whole and can apply to multiple events.
