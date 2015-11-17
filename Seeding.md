@@ -1,4 +1,4 @@
-This page covers the "Seeding" page and "Seed Generator" page located in the Events section of your tournament's admin.
+This page covers the "Seeding" page located in the Events section of your tournament's admin. If you are just starting to seed your tournament we recommend using the [[Seed Generator]].
 
 #### Seeding
 You can make smaller changes by using the Seeding page to manually seed players. 
