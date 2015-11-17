@@ -1,6 +1,7 @@
 This page covers the bracket setup page located in the admin section of your tournament.
 
-#### Bracket Setup
+#### Bracket Setup Overview
+
 Bracket setup is organized by event, and for those events you need to establish the different phases you want your event to run in. We support all the common bracket setups and seeding options including but not limited to:
 - **Single Phase Double Elimination**
 
@@ -17,7 +18,7 @@ Bracket setup is organized by event, and for those events you need to establish 
 
 **Currently our system will seed all the phases after the first phase by the overall seeding from the first phase**. We will be adding options to change this during phase setup very soon. In the meantime it is recommended that you reseed your the later phases manually (covered in the seeding section below) or contact us via email at hello@smash.gg and we can reseed them programmatically to your liking.
 
-**Setting up the phases**
+**Setting up your phases**
 - First add all the phases you are going to use for your event, before linking them.
 - For each phase, you can edit the settings by clicking on the edit pencil in the upper right hand corner of the phase panel. 
 - When you are linking phases expand the advanced options and consider these settings:
