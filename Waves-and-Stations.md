@@ -1,9 +1,16 @@
-Under the **Phases** section of each event you will see **Stations** and **Waves**.  
+#### Waves and Stations
 
-**Waves** - When you add a wave you can give it a start and end time. This is optional, waves will work without setting times.  
+- Create waves and streams for your tournament and stations for your events. If stations are being used for multiple events (i.e. Melee Singles and Melee Doubles) create the stations at the tournament level.
 
-**Stations** - You can add stations and number of setups per station.  This will be used to help you keep track of and schedule matches.  You can assign an entire pool or an individual match to a station.  
+**Waves**
+- Your waves are created at the tournament level, so each one of these waves are for the tournament as a whole and can apply to multiple events.
 
-Click **Edit** to the right of each pool to assign the pool to a station or wave.  You can also name the pool or use the pool captain's name.  
+- When adding your waves it's highly recommended that you name your Waves alphabetically starting with A. Since waves are set on the tournament you don't need any game or event identifier as part of the name. To associate a wave with a pool read our [Creating and Configuring Phases Page](https://github.com/smashgg/support/wiki/Creating-and-configuring-phases).
 
-![](https://cloud.githubusercontent.com/assets/12819715/8968189/b0c682c6-3609-11e5-9c34-9c48cdefce69.jpg)
+**Stations**
+- Stations must be created globally if they serve multiple events (i.e. if a station is used for Melee Singles and Melee Doubles).
+- The recommended configuration for a multiple event tournament is to separate the station numbers so as to group the events individually. For example:
+
+![screen shot 2015-11-16 at 1 45 38 pm](https://cloud.githubusercontent.com/assets/279776/11195785/a81787a0-8c68-11e5-8910-a7d6523a6dbf.png)
+
+If you haven't assigned Waves and Stations to your pools or brackets read our [Creating and Configuring Phases Page](https://github.com/smashgg/support/wiki/Creating-and-configuring-phases) to learn how.
