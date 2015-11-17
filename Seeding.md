@@ -26,3 +26,5 @@ You can make smaller changes by using the Seeding page to manually seed players.
 - To change seeding drag the players on the right side column. Drag-Drop on the bracket coming soon.
 
 ![screen shot 2015-11-16 at 2 00 31 pm](https://cloud.githubusercontent.com/assets/279776/11196143/a79a80f0-8c6a-11e5-8e94-c7ded5c148e0.png)
+
+For common issues with brackets read the Common Issues section on our [Reporting Page](https://github.com/smashgg/support/wiki/Reporting)
