@@ -9,25 +9,32 @@ This page covers the "Brackets" page located in Reporting section of your tourna
 
 - Clicking edit on a match will bring up the reporting modal. Quick Report will let you report (W or L) or match score (3-0, 2-1, etc.). Start Match will give you in depth reporting. 
 
-![screen shot 2015-11-16 at 2 04 42 pm](https://cloud.githubusercontent.com/assets/279776/11196594/cd40f51c-8c6c-11e5-828b-9226bff49c2c.png)
+- Here are your options when you open the Reporting Modal:
 
 ![screen shot 2015-11-16 at 2 04 22 pm](https://cloud.githubusercontent.com/assets/279776/11196431/cf76f3c8-8c6b-11e5-9930-0c7cc6f18add.png)
 
-- Assigning matches to a stream will add them to the stream queue. To manage the stream queue use the stream queue tab. To make the stream queue public turn on the "Live header" in publishing.
+- Clicking Start Match will start a timer on the match and allow you to report details about the match:
+![screen shot 2015-11-16 at 2 04 42 pm](https://cloud.githubusercontent.com/assets/279776/11196594/cd40f51c-8c6c-11e5-828b-9226bff49c2c.png)
 
-- You can swap players in a bracket after the bracket has started and **before** they've played a match  
+- These details are not required and you can always quick report a match by clicking quick report.
+<img width="450" alt="screen shot 2015-11-17 at 1 22 32 pm" src="https://cloud.githubusercontent.com/assets/279776/11225377/afad1cac-8d2e-11e5-8447-b7f3f51f4ccc.png">
+
+- The reporting modal allows you to assign sets to a station or stream. Clicking any station brings up a modal that lets you pick the station. Each station rows shows the number of unplayed sets at that station.
+
+- If you assign a set to a stream it will add that set to the stream queue. To manage the stream queue use the stream queue tab. To make the stream queue public turn on the “Live header” setting in the Publishing section of the admin
+
 
 **Round Robin Reporting**
-- Round Robin reporting has more reporting options such as W/L mode which when selected you only need to click W or L designate an outcome. 
+- Round Robin reporting has more reporting options than bracket reporting does. We provide simpler flows to make it quicker to report. 
 
-- Finalize placements button shows a modal where you can pick the final standings in the round robin pool by clicking on the arrows, which moves the entrants and hitting submit. You can continue to report the matches for the data, but regardless of those results the entrants progressing will remain the same. **This can be used for custom tiebreakers**
+  - Win / Loss Mode: By Switching Switch to Win / Loss mode and all you need to report is who won each set by clicking W or L. Switch to Win Loss Mode by clicking the radio buttons above the round Robin grid.
+  
+  - Finalize placements: Finalize Placements allows you to just enter the final standings in the round robin pool. To do this click the "Finalize Placements" button in the upper right hand corner to present a modal with the current standings. Use the arrows to move players up and down and then him submit when you are done. You can continue to report the matches for the data, but regardless of those results the entrants progressing will remain the same. **This can be used for custom tiebreakers**
 
-![screen shot 2015-11-16 at 2 13 03 pm](https://cloud.githubusercontent.com/assets/279776/11196542/7eb9840e-8c6c-11e5-8a7a-f7b56cb41bc7.png)
-
-- Our default Round Robin tiebreaker goes by Sets, Games and then Head to Head.
+- The default Round Robin tiebreaker goes by Sets, Games and then Head to Head. If you wish to override those settings use the Finalize Placements flow described above
 
 
-#### Common Issues
+#### FAQ
 
 ##### Adding a player after the phase has already started
 
