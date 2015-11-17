@@ -16,7 +16,7 @@ Bracket setup is organized by event, and for those events you need to establish 
  - Winners stay in winners, Losers stay in losers, seeded by overall seeding. Example: Eclipse Melee Doubles: https://smash.gg/tournament/eclipse/brackets 
  - All players progress to winners side and are reseeded to avoid pools rematches.
 
-**Currently our system will seed all the phases after the first phase by the overall seeding from the first phase**. We will be adding options to change this during phase setup very soon. In the meantime it is recommended that you reseed your the later phases manually (covered in the seeding section below) or contact us via email at hello@smash.gg and we can reseed them programmatically to your liking.
+**Currently our system will seed all the phases after the first phase by the overall seeding from the first phase**. We will be adding options to change this during phase setup very soon. In the meantime it is recommended that you reseed your the later phases manually (covered in the seeding section below) or contact us via email at hello@smash.gg and we can reseed them programmatically to your liking. To learn more about seeding visit the [Seeding Page](https://github.com/smashgg/support/wiki/Seeding)
 
 **Setting up your phases**
 - First add all the phases you are going to use for your event, before linking them.
