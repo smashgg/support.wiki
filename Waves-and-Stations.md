@@ -1,8 +1,8 @@
 This page will cover the "Waves and Stations" page located in the Events section of your tournament admin.
 
-#### Waves, Stations and Streams
+#### Waves and Stations
 
-- You create waves and streams for your tournament and stations for your events. If stations are being used for multiple events (i.e. Melee Singles and Melee Doubles) create the stations at the tournament level.
+- Waves and streams are created at the tournament level and stations can be created by event or can be created for at the tournament level as well. If stations are being used for multiple events (i.e. Melee Singles and Melee Doubles) create the stations at the tournament level.
 
 **Waves**
 - Your waves are created at the tournament level, so each one of these waves are for the tournament as a whole and can apply to multiple events.
@@ -17,6 +17,6 @@ This page will cover the "Waves and Stations" page located in the Events section
 
 **Streams**
 - Streams are treated throughout our site the same as stations except you provide a Twitch channel and we use that to embed your stream(s) on the tournaments public page. We are adding more embed providers soon so you will able to add other stream channels soon.
-- Streams are created globally for the tournament and are not unique to any single event. To learn more about assigning matches to the stream read more about it on our [Reporting Page](https://github.com/smashgg/support/wiki/Reporting)
+- Streams are created at the tournament level and are not unique to any single event. To learn more about assigning matches to the stream read more about it on our [Reporting Page](https://github.com/smashgg/support/wiki/Reporting)
 
 If you haven't assigned Waves and Stations to your pools or brackets read our [Creating and Configuring Phases Page](https://github.com/smashgg/support/wiki/Creating-and-configuring-phases) to learn how.
