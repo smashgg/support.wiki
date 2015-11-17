@@ -1,23 +1,30 @@
+This page covers the bracket setup page located in the admin section of your tournament.
 
+#### Bracket Setup
+Bracket setup is organized by event, and for those events you need to establish the different phases you want your event to run in. We support all the common bracket setups and seeding options including but not limited to:
+- **Single Phase Double Elimination**
 
-**1. Add phases** 
+- **Round Robin Pools to Double Elimination Bracket.**
+ - All progressed players move to winners side and are seeded by overall seeding.
+ - All progressed players move to winners side and are seeded by pool placement to avoid rematches. Example: Wunderland II Melee Singles https://smash.gg/tournament/wunderland-ii-winter-wunderland/brackets/10648/3036
+ - Place some in winners, some in losers reseeded by pool placement to avoid rematches.
 
-The first thing you'll want to do when customizing an event (Melee singles for example) is to create the phases you'll need.  For example, if your tournament will start with round robin pools followed by a double elimination bracket you'll need two phases.  Give each phase a name and order.  In this example pools would be 1 and the bracket would be 2.  Add all of the phases you'll need before configuring them.  
+- **Double Elimination Bracket Pools to Double Elimination Bracket.**
+ - A continued bracket. Example: Big House 4 Melee Doubles: https://smash.gg/tournament/the-big-house-5/brackets
+ - Winners stay in winners, Losers stay in losers but are reseeded to avoid pools rematches in the first rounds. Tipped off 11 Melee Singles: https://smash.gg/tournament/tipped-off-11/brackets
+ - Winners stay in winners, Losers stay in losers, seeded by overall seeding. Example: Eclipse Melee Doubles: https://smash.gg/tournament/eclipse/brackets 
+ - All players progress to winners side and are reseeded to avoid pools rematches.
 
-**2. Configure**
+**Currently our system will seed all the phases after the first phase by the overall seeding from the first phase**. We will be adding options to change this during phase setup very soon. In the meantime it is recommended that you reseed your the later phases manually (covered in the seeding section below) or contact us via email at hello@smash.gg and we can reseed them programmatically to your liking.
 
-It is best to configure the phases in order.  To configure a phase click large red **Configure** button or click the  ![](https://cloud.githubusercontent.com/assets/12819715/8566272/3fb364a0-251a-11e5-844f-ae63502a02d0.png)  button on the far right of the phase.  You will see this pop-up menu:  
-![](https://cloud.githubusercontent.com/assets/12819715/8566297/758784f8-251a-11e5-9097-04bdfa00d8c4.png)
+**Setting up the phases**
+- First add all the phases you are going to use for your event, before linking them.
+- For each phase, you can edit the settings by clicking on the edit pencil in the upper right hand corner of the phase panel. 
+- When you are linking phases expand the advanced options and consider these settings:
+ - **Order:** Order the phase is in the sequence of progressions 
+ - **Progressing per Pool:** Number of players per pool that will progress to the next phase
+ - **Phase To Progress Into:** Your first phase should select the phase it is progressing into from this dropdown.
+ - **Preserve losses from previous phase:** This will keep players that are in losers in the previous phase in losers. Only applicable for Double Elimination -> Double Elimination.
 
-* **Pool Type** - choose between round robin and double elimination.  You can have bracket pools or round robin finals if you like.  
-
-* **Select Individual Entrants** - For the first phase of your tournament (pools in our example) you need to specify which entrants will be in the phase.  Click the checkbox to open a drop down menu of all of the entrants for this event.  **Note** - Splitting pools into multiple waves is covered here.  Even if you want multiple waves, pools would still be just one phase.
-
-* **Number of Pools** - Set the number of pools in the phase.  For the final phase, this will be 1.
-
-* **Progressing per Pool** - Enter how many entrants will progress out of each pool.  For the final phase this will be 1.  
-
-* **Phase to Progress Into** - What phase will entrants progress to?  In this example pools progresses into the bracket.  Select the next phase from the drop down and entrants will automatically be placed into that phase based on the results.  
-
-* **Losers Consolation Phase** - If you have a consolation bracket select that phase from the drop down.  The losers will automatically be placed into that phase.  This is **not** related to the losers half of a double elimination bracket.  
+Any questions on progressions and seeding of events and phases can be directed to hello@smash.gg
 
