@@ -24,4 +24,5 @@
 * [[Creating and configuring phases]]
 * [[Waves and Stations]]
 * [[Seeding]]
+* [[Reporting]]
 
