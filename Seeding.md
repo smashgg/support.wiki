@@ -1,3 +1,5 @@
+This page covers the "Seeding" page located in the Events section of your tournament's admin.
+
 **Seeding your pools**
 - Seed your pools by drag and dropping entrants across pools, or by re-ordering the overall seed list on the right. **Remember to hit save in the upper right hand corner to save your changes before navigating away**
 
