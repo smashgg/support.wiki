@@ -1,0 +1,24 @@
+#### Reporting
+
+- To begin reporting you must start the initial phase of your event. You start your phases from the Bracket Setup tab
+
+- You can only report from the Brackets tab. If you see a blue alert box at the top of the bracket you are on the seeding page
+
+- Clicking edit on a match will bring up the reporting modal. Quick Report will let you report (W or L) or match score (3-0, 2-1, etc.). Start Match will give you in depth reporting. 
+
+![screen shot 2015-11-16 at 2 04 42 pm](https://cloud.githubusercontent.com/assets/279776/11196594/cd40f51c-8c6c-11e5-828b-9226bff49c2c.png)
+
+![screen shot 2015-11-16 at 2 04 22 pm](https://cloud.githubusercontent.com/assets/279776/11196431/cf76f3c8-8c6b-11e5-9930-0c7cc6f18add.png)
+
+- Assigning matches to a stream will add them to the stream queue. To manage the stream queue use the stream queue tab. To make the stream queue public turn on the "Live header" in publishing.
+
+- You can swap players in a bracket after the bracket has started and **before** they've played a match  
+
+**Round Robin Reporting**
+- Round Robin reporting has more reporting options such as W/L mode which when selected you only need to click W or L designate an outcome. 
+
+- Finalize placements button shows a modal where you can pick the final standings in the round robin pool by clicking on the arrows, which moves the entrants and hitting submit. You can continue to report the matches for the data, but regardless of those results the entrants progressing will remain the same. **This can be used for custom tiebreakers**
+
+![screen shot 2015-11-16 at 2 13 03 pm](https://cloud.githubusercontent.com/assets/279776/11196542/7eb9840e-8c6c-11e5-8a7a-f7b56cb41bc7.png)
+
+- Our default Round Robin tiebreaker goes by Sets, Games and then Head to Head.
