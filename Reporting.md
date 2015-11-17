@@ -1,5 +1,3 @@
-#### Reporting
-
 - To begin reporting you must start the initial phase of your event. You start your phases from the Bracket Setup tab
 
 - You can only report from the Brackets tab. If you see a blue alert box at the top of the bracket you are on the seeding page
