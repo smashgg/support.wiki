@@ -25,3 +25,17 @@ This page covers the "Brackets" page located in Reporting section of your tourna
 ![screen shot 2015-11-16 at 2 13 03 pm](https://cloud.githubusercontent.com/assets/279776/11196542/7eb9840e-8c6c-11e5-8a7a-f7b56cb41bc7.png)
 
 - Our default Round Robin tiebreaker goes by Sets, Games and then Head to Head.
+
+
+#### Common Issues
+
+**Adding a player after the bracket has already started**
+**A player can only be added to a pool if there are Bye spots open, and if the player who has the bye has not reported their match**
+You can reset matches that the opponent has already reported in order to add the new player if you choose.
+To add a player:
+- Go to the Attendees page in the tournament's admin and click "Add Attendee" button in the top right corner.
+- In the modal find or add the player using the gamertag search. Fill out the required fields below and select the phase and pool you want to enter them into. Auto will find the first available bye in any pool and place them there.
+
+<img width="403" alt="screen shot 2015-11-17 at 12 45 48 pm" src="https://cloud.githubusercontent.com/assets/279776/11224333/527198f6-8d29-11e5-962d-aa8ff8653dd1.png">
+
+**
