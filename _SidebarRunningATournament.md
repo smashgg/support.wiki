@@ -24,3 +24,4 @@
 * [[Seeding]]
  * [[Seed Generator]]
 * [[Reporting]]
+* [[Conflicts]]
