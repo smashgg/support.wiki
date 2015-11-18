@@ -18,4 +18,4 @@ The seeding of the first phase of your event is what determines the overall seed
 
 ![screen shot 2015-11-16 at 2 00 31 pm](https://cloud.githubusercontent.com/assets/279776/11196143/a79a80f0-8c6a-11e5-8e94-c7ded5c148e0.png)
 
-For common issues seeding players after the phase has started read the Common Issues section on our [Reporting Page](https://github.com/smashgg/support/wiki/Reporting)
+For common issues seeding players after the phase has started read the FAQ section on our [Reporting Page](https://github.com/smashgg/support/wiki/Reporting)
