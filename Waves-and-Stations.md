@@ -2,6 +2,8 @@ This page will cover the "Waves and Stations" page located in the Events section
 
 #### Waves and Stations
 
+- Waves are useful to layout your tournaments schedule. They are very useful for tournaments with multiple events because they create blocks of time where you designate players to a specific event and can help avoid conflicts between players. To read more about conflicts and how to resolve them go to the [[Conflicts]] page.
+
 - Waves and streams are created at the tournament level and stations can be created by event or can be created for at the tournament level as well. If stations are being used for multiple events (i.e. Melee Singles and Melee Doubles) create the stations at the tournament level.
 
 **Waves**
