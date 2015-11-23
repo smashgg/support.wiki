@@ -3,20 +3,6 @@ This page covers the "Bracket Setup" page located in the Event Setup section of 
 #### Bracket Setup Overview
 
 Bracket setup is organized by event, and for those events you need to establish the different phases. We support all the common bracket setups and seeding options including but not limited to:
-- **Single Phase Double Elimination**
-
-- **Round Robin Pools to Double Elimination Bracket.**
- - All progressed players move to winners side and are seeded by overall seeding.
- - All progressed players move to winners side and are seeded by pool placement to avoid rematches. Example: Wunderland II Melee Singles https://smash.gg/tournament/wunderland-ii-winter-wunderland/brackets/10648/3036
- - Place some in winners, some in losers reseeded by pool placement to avoid rematches.
-
-- **Double Elimination Bracket Pools to Double Elimination Bracket.**
- - A continued bracket. Example: Big House 4 Melee Doubles: https://smash.gg/tournament/the-big-house-5/brackets
- - Winners stay in winners, Losers stay in losers but are reseeded to avoid pools rematches in the first rounds. Tipped off 11 Melee Singles: https://smash.gg/tournament/tipped-off-11/brackets
- - Winners stay in winners, Losers stay in losers, seeded by overall seeding. Example: Eclipse Melee Doubles: https://smash.gg/tournament/eclipse/brackets 
- - All players progress to winners side and are reseeded to avoid pools rematches.
-
-**Currently our system will seed all the phases after the first phase by the overall seeding from the first phase**. We will be adding options to change this during phase setup very soon. In the meantime we recommend that you reseed your the later phases manually or contact us via email at hello@smash.gg. To learn more about seeding visit the [Seeding Page](https://github.com/smashgg/support/wiki/Seeding)
 
 **Setting up your phases**
 - First add all the phases you are going to use for your event, before linking them.
@@ -31,4 +17,6 @@ Bracket setup is organized by event, and for those events you need to establish 
 - If your event has waves you will want to assign your pools to those waves by clicking the "Edit" button on pool. This will bring up a modal that will allow you to assign a wave and station to your pool. If you haven't set up your waves and stations you can find out how to do this at our [Waves and Stations Page](https://github.com/smashgg/support/wiki/Waves-and-Stations)
 
 Any questions on progressions and seeding of events and phases can be directed to hello@smash.gg or answered on our [Seeding Page](https://github.com/smashgg/support/wiki/Seeding)
+
+For Examples on specific phase setups visit our [[Phase Setup Examples]] page
 
