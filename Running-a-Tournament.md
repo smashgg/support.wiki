@@ -22,6 +22,7 @@
 ####[[Event Setup]]####
 * [[How to add a custom event]]
 * [[Creating and configuring phases]]
+ * [[Phase Setup Examples]]
 * [[Waves and Stations]]
 * [[Seeding]]
  * [[Seed Generator]]
