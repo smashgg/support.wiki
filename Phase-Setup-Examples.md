@@ -1,4 +1,8 @@
+#### Phase Setup Examples
+Our bracketing system supports all the common bracket progressions. Here are some of the common examples:
+
 - **Single Phase Double Elimination**
+ - A standard Double Elimination brackets seeded from the beginning. Example: SSS 36 Melee Doubles https://smash.gg/tournament/super-smash-sundays-36/brackets/10826/3327/10614
 
 - **Round Robin Pools to Double Elimination Bracket.**
  - All progressed players move to winners side and are seeded by overall seeding.
