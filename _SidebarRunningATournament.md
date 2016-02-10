@@ -5,7 +5,7 @@
 * [[Publishing]]
 
 **[[Registration]]**
-* [[Adding multiple tournament pass types]] *Spectator badges, single day passes, etc.*
+* [[Adding multiple tournament pass types]]
 * [[Creating custom registration details]]
 * [[Registration caps, venue and event fees]]
 * [[Creating custom registration fields]]
