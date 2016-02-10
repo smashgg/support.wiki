@@ -1,3 +1,8 @@
-To add multiple venue fee options, go to the "Settings" section under "Registration". Scroll down to the Registration Fields and click the "Venue Fee" section. By Default your Venue Fee is set to a checkbox, switch it to multiple choice to multiple options. A form with multiple venue fee options should appear below and your page should look like this:
+- To add multiple venue fee options, go to the "Settings" section under "Registration". 
+- Scroll down to the Registration Fields and click the "Venue Fee" section. By Default your Venue Fee is set to a checkbox, switch it to multiple choice. 
+- A form with multiple venue fee options should appear below and your page should look like the image below.
 
+**REQUIRED: Make sure to add Titles to each venue fee option type.**
+
+![image](https://cloud.githubusercontent.com/assets/279776/12961099/90301188-cff3-11e5-9647-3862a8fe5075.png)
 
