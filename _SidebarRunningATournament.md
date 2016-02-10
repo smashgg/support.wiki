@@ -11,7 +11,6 @@
 * [[Creating custom registration fields]]
 * [[Attendee Agreements]]
 * [[Attendee Management]]
-* [[Adding Multiple Venue Fee Options]]
 
 
 **[[Payments]]**
