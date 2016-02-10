@@ -1,10 +1,9 @@
-#### Adding multiple pass options
 
 - To add multiple venue fee options, go to the "Settings" section under "Registration" in your tournament admin.
 
 ![screen shot 2016-02-10 at 1 09 28 pm](https://cloud.githubusercontent.com/assets/279776/12961887/91977e9a-cff7-11e5-9d0b-65d3c2a96bb1.png)
 
-- Under the "Registration Fields" section and click the "Venue Fee" section in the settings box. By default your venue fee is set to a checkbox. When set to a checkbox, venue fee is a single option that players select during checkout. To add more options select multiple choice.
+- Under the "Registration Fields" section and click the "Venue Fee" section in the settings box. By default your venue fee is set to a checkbox. To add more options select multiple choice.
 
 ![screen shot 2016-02-10 at 1 16 11 pm](https://cloud.githubusercontent.com/assets/279776/12962047/804f79d4-cff8-11e5-9770-1ec538ccfa21.png)
 
