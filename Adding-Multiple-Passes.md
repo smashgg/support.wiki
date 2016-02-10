@@ -1,4 +1,4 @@
-- To add multiple venue fee options, go to the "Settings" section under "Registration". 
+- To add multiple venue fee options, go to the "Settings" section under "Registration" in your tournament admin. 
 - Scroll down to the "Registration Fields" section and click the "Venue Fee" section in the settings box. By default your Venue Fee is set to a checkbox, switch it to multiple choice. 
 - A form with multiple venue fee options should appear below and will look like the image below. **Make sure to add titles and prices to all your options**
 
