@@ -5,7 +5,7 @@
 * [[Publishing]]
 
 **[[Registration]]**
-* [[Adding Multiple Venue Fee Options]]
+* [[Adding multiple passes]]
 * [[Creating custom registration details]]
 * [[Registration caps, venue and event fees]]
 * [[Creating custom registration fields]]
