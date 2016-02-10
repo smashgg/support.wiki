@@ -23,8 +23,7 @@ Here is an example of how Genesis 3 setup their multiple pass options.
 
 #### Viewing what pass options attendees have purchased
 
-- To view the passes attendees have purchase, export your attendees from the attendees admin. For more information visit the attendees page
-
+- You can view your attendees pass options by exporting attendees in the [Attendee Management](https://github.com/smashgg/support/wiki/Attendee-Management) page.
 
 
 
