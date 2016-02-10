@@ -5,11 +5,13 @@
 * [[Publishing]]
 
 **[[Registration]]**
+* [[Adding Multiple Venue Fee Options]]
 * [[Creating custom registration details]]
 * [[Registration caps, venue and event fees]]
 * [[Creating custom registration fields]]
 * [[Attendee Agreements]]
 * [[Attendee Management]]
+
 
 **[[Payments]]**
 * [[Comparing Payment Options]]  
