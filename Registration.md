@@ -12,6 +12,7 @@ Once logged in, you will be able to see the admin tab on your tournament's home 
 ![](https://cloud.githubusercontent.com/assets/12819715/8519101/48a2fab4-238d-11e5-9bf3-4cc89b080bf9.png)
 
 ####Detailed Registration Topics####
+* [[Adding Multiple Passes]]
 * [[Creating custom registration details]]
 * [[Registration caps, venue and event fees]]
 * [[Creating custom registration fields]]
