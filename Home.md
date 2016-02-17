@@ -3,6 +3,7 @@
 
 
 | **[[About smash.gg]]** | **[[Manage My Account]]** | **[[Attending a Tournament]]**| **[[Running a Tournament]]** |
+|:------------------:|:--------------------------:|:------------------------:|:------------------------:|
 |        -           |                           -|     -                    |    -                     |
 |Who we are|Your account settings and profile|Registering for and attending a tournament|A step-by-step guide to running your tournament on smash.gg|
 
