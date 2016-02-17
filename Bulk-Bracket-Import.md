@@ -11,7 +11,7 @@ Argument   | Example     | Required   | Description
 Argument   | Example     | Required   | Description
 ---------- | ----------- | ---------- | -----------
 `type`   | `"melee_singles"`              | Required | Any underscore-joined combination of `["melee", "wiiu", "brawl", "64", "pm"]` and `["singles", "doubles"]`.
-`skills` | ```{1234: 10, 1235: 6}```          | Optional | Optional mapping of participant ID to skill tier. Skill tiers range from 0 to 10 where 10 is the most skilled tier of player. This is used in bracket projections and automatic bracket ordering.
+`skills` | `{1234: 10, 1235: 6}`          | Optional | Optional mapping of participant ID to skill tier. Skill tiers range from 0 to 10 where 10 is the most skilled tier of player. This is used in bracket projections and automatic bracket ordering.
 `phases` | Array of `PhaseConfig` objects | Optional |
 
 #### `PhaseConfig`
@@ -38,7 +38,7 @@ Argument   | Example     | Required   | Description
 Argument   | Example     | Required   | Description
 ---------- | ----------- | ---------- | -----------
 `seed`        | `3`                       | Optional | The ordering of this seed within the phase. 1 is the highest seeded position.
-`origin`      | `SeedOriginConfig` object | Required |
+`origin`      | `SeedOriginConfig` object | Required | [SeedOriginConfig](#seedoriginconfig)
 `destination` | `SeedDestConfig` object   | Required |
 
 #### `SeedOriginConfig`
