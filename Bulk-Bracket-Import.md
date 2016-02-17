@@ -19,7 +19,7 @@ Argument   | Example     | Required   | Description
 ---------- | ----------- | ---------- | -----------
 `name`  | `"Pools"`, `"Top 32"`         | Required | Publicly visible name of the phase
 `type`  | `"double_elimination"`        | Required | One of `["round_robin", "double_elimination", "single_elimination"]`
-`pools` | `4` or `PoolConfig` object    | Optional | Either an integer number of pools or `PoolConfig` object. Defaults to 1.
+`pools` | `4` or `PoolConfig` object    | Optional | Either an integer number of pools or [PoolConfig](#poolconfig) object. Defaults to 1.
 `seeds` | array of `SeedConfig` objects | Optional | [SeedConfig](#seedconfig)
 
 #### `PoolConfig`
