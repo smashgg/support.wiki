@@ -10,7 +10,6 @@
 * [[Creating custom registration details]]
 * [[Registration caps, venue and event fees]]
 * [[Creating custom registration fields]]
-* [[Attendee Agreements]]
 * [[Attendee Management]]
 
 ####[[Payments]]####
