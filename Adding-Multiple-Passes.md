@@ -1,29 +1,65 @@
+You may want to offer both competitor and spectator passes. By default tournaments start with only competitor passes.
 
-- To add multiple venue fee options, go to the "Settings" section under "Registration" in your tournament admin.
+To add spectator passes:
 
-![screen shot 2016-02-10 at 1 09 28 pm](https://cloud.githubusercontent.com/assets/279776/12961887/91977e9a-cff7-11e5-9d0b-65d3c2a96bb1.png)
-
-- Under the "Registration Fields" section and click the "Venue Fee" section in the settings box. By default your venue fee is set to a checkbox. To add more options select multiple choice.
-
-![screen shot 2016-02-10 at 1 16 11 pm](https://cloud.githubusercontent.com/assets/279776/12962047/804f79d4-cff8-11e5-9770-1ec538ccfa21.png)
-
-#### Pass Options
-
-- Once you have selected a multiple choice Venue Fee, you can add options for competitors and spectators with the following options:
- - **Type**: Set whether this pass is for Competitors or Spectators. A competitor pass allows people to register for events. A spectator pass doesn't allow event regitration. 
-registration.
- - **Registration Option End Date**: *(Optional)* Set a date here to set a cut off date for this option.
+1. Go to your tournament's **Admin** tab.
+2. Click on the section labeled **Settings** under the **Registration** header of the admin menu.
+3. In the section labeled **Registration Fields** click on the **Venue Fee** section.
+4. By default the venue fee is set to a **Checkbox** type. Change the venue fee type to **Multiple Choice**.
+5. Fill out the settings for each of your Venue Fee options:
  - **Title**: Set the name of the pass (i.e. Spectator, Competitor, Sunday Only Spectator, ...)
+ - **Type**: Choose whether this pass is for Competitors or Spectators. A competitor pass allows people to register for events. A spectator pass doesn't allow event registration. 
  - **Price**: Set the price of the pass. 
+ - **Registration Option End Date**: *(Optional)* Set a cut off date for this option.
 
-Here is an example of how Genesis 3 setup their multiple pass options.
+### Examples
 
-![screen shot 2016-02-10 at 1 19 19 pm](https://cloud.githubusercontent.com/assets/279776/12962131/eee8dafc-cff8-11e5-8b5b-9cbb76c48721.png)
+#### 1.  A competitor pass and a spectator pass
 
-#### Viewing what pass options attendees have purchased
+This is used by single day tournaments or tournaments that just have one type of competitor and spectator.  Enter the following settings:
 
-- You can view your attendees pass options by exporting attendees in the [Attendee Management](https://github.com/smashgg/support/wiki/Attendee-Management) page.
+**Competitor**
+ - **Title**: Competitor
+ - **Price**: 10
+ - **Type**: Competitor
 
 
+**Spectator**
+ - **Title**: Spectator
+ - **Price**: 5
+ - **Type**: Spectator
+
+On the left is what your admin should look like and on the right is what the user will see when registering:
+
+![2-options](https://cloud.githubusercontent.com/assets/279776/13124228/0edfcc86-d575-11e5-9da5-c865b0e90433.png)
+
+
+#### 2.  A competitor pass and multiple spectator passes
+
+This would be used by tournaments that have spectator passes for individual days or with different access levels. The **Title** is what describes the difference between the passes.  Enter the following settings:
+
+**Competitor**
+ - **Title**: Competitor
+ - **Price**: 20
+ - **Type**: Competitor
+
+**3 Day Spectator**
+ - **Title**: 3 Day Spectator
+ - **Price**: 15
+ - **Type**: Spectator
+ - **Registration Option End Date**: 2/19/2016 08:00:00 AM
+
+**Sunday Spectator**
+ - **Title**: Sunday Spectator
+ - **Price**: 5
+ - **Type**: Spectator
+ - **Registration Option End Date**: 2/20/2016 11:59:59 PM 
+
+On the left is what your admin should look like and on the right is what the user will see when registering:
+
+![3-options](https://cloud.githubusercontent.com/assets/279776/13124241/1cf3f540-d575-11e5-836f-55b66f70e31b.png)
+
+### Viewing the purchased passes
+You can view your attendees pass options by using the export button in the [Attendee Management](https://github.com/smashgg/support/wiki/Attendee-Management) page.
 
 
