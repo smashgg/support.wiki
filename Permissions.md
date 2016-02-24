@@ -12,4 +12,4 @@ Once logged in, you will be able to see the admin tab on your tournament's home 
 There are three types of permissions:
 * **Administrator** - Full admin permissions, can edit and remove other admins
 * **Manager** - Just like Administrator but cannot edit or remove admins.  Still has full access to **Payments** and **Publishing**.
-* **Reporters** - Reporters is just a placeholder for now, it doesn't do anything yet.  In the future this will allow a user to report matches and edit tournament details.  They will not have access to **Permissions**, **Publishing**, or **Payments**.
+* **Reporters** - Allows a user to report matches and edit tournament details.  They do not have access to **Permissions**, **Publishing**, or **Payments**.
