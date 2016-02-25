@@ -15,4 +15,4 @@ To setup your brackets:
 **Delete** or **restart** phases by using the gear icon above the phase.  
 ![phase-gear](https://cloud.githubusercontent.com/assets/12819715/13305962/bdd31944-db1c-11e5-929a-d06dcc591659.png)
 
-Please see our **Bracket Configuration Examples** for additional help.
+Please see our [[Bracket configuration examples]] for additional help.
