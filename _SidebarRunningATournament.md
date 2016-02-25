@@ -20,7 +20,7 @@
 
 **[[Event Setup]]**
 * [[How to add a custom event]]
-* [[Creating and configuring phases]]
+* [[Setting up your brackets]]
  * [[Phase Setup Examples]]
 * [[Waves and Stations]]
 * [[Seeding]]
