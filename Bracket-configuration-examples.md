@@ -17,7 +17,7 @@ In this example we will set up 32 pools with 2 entrants progressing from each po
 Notice that the Pools phase shows progressions going into Bracket, and the Bracket phase shows entrants coming from Pools. 
 
 #### Double elimination pools into Top 64 into Top 8
-In this example we will set up 16 double elimination pools progressing into the Top 64 bracket.  We will have a separate phase for Top 8 so that it may be run independently.  Winners and losers will be preserved, essentially making this one giant bracket.  We will also seed out the top 16 seeds, placing them directly into the Top 64 phase.  Before starting, you must have **enabled the events** you will be running.
+In this example we will set up 16 double elimination pools progressing into the Top 64 bracket.  We will have a separate phase for Top 8 so that it may be run independently.  Winners and losers will be preserved, essentially making this one giant bracket.  We will also seed out the top 16 seeds, placing them directly into the Top 64 phase.  Before starting, you must have [**enabled the events**](https://github.com/smashgg/support/wiki/Event-Setup) you will be running.
 
 1.  Begin by changing the default phase's title to "Pools" and choose Double Elimination as the pool type.  This will be the first phase.
 2.  Add phases titled "Top 64" and "Top 8" and choose Double Elimination as the pool type for each.  These will be the second and third phases.
