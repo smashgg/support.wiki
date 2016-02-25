@@ -1,5 +1,5 @@
 #### Round robin pools into double elimination final bracket
-In this example we will set up 32 pools with 2 entrants progressing from each pool to a double elimination bracket.  Before starting, you must have **enabled the events** you will be running.
+In this example we will set up 32 pools with 2 entrants progressing from each pool to a double elimination bracket.  Before starting, you must have [**enabled the events**](https://github.com/smashgg/support/wiki/Event-Setup) you will be running.
 
 1.  Begin by changing the default phase's title to "Pools" and choose Round Robin as the pool type.  This will be the first phase.
 2.  Add a phase titled "Bracket" and choose Double Elimination as the pool type.  This will be the second phase.
