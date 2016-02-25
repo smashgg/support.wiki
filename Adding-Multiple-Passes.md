@@ -14,7 +14,7 @@ To add spectator passes:
 
 ### Examples
 
-#### - A competitor pass and a spectator pass
+#### A competitor pass and a spectator pass
 
 This is used by single day tournaments or tournaments that just have one type of competitor and spectator.  Enter the following settings:
 
@@ -33,7 +33,7 @@ On the left is what your admin should look like and on the right is what the use
 
 ![2-options](https://cloud.githubusercontent.com/assets/279776/13124228/0edfcc86-d575-11e5-9da5-c865b0e90433.png)  
 
-#### - A competitor pass and multiple spectator passes
+#### A competitor pass and multiple spectator passes
 
 This would be used by tournaments that have spectator passes for individual days or with different access levels. The **Title** is what describes the difference between the passes.  Enter the following settings:
 
