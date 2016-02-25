@@ -7,7 +7,7 @@ To add spectator passes:
 3. In the section labeled **Registration Fields** click on the **Venue Fee** section.
 4. By default the venue fee is set to a **Checkbox** type. Change the venue fee type to **Multiple Choice**.
 5. Fill out the settings for each of your Venue Fee options:
- - **Title**: Set the name of the pass (i.e. Spectator, Competitor, Sunday Only Spectator, ...)
+ - **Title**: Set the name of the pass (i.e. Spectator, Competitor, Sunday Only Spectator, etc.)
  - **Type**: Choose whether this pass is for Competitors or Spectators. A competitor pass allows people to register for events. A spectator pass doesn't allow event registration. 
  - **Price**: Set the price of the pass. 
  - **Registration Option End Date**: *(Optional)* Set a cut off date for this option.
