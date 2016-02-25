@@ -21,7 +21,7 @@
 ####[[Event Setup]]####
 * [[How to add a custom event]]
 * [[Setting up your brackets]]
- * [[Phase Setup Examples]]
+ * [[Bracket configuration examples]]
 * [[Waves and Stations]]
 * [[Seeding]]
  * [[Seed Generator]]
