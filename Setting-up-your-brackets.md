@@ -1,4 +1,4 @@
-Before starting, you must have **enabled the events** you will be running.  
+Before starting, you must have [**enabled the events**](https://github.com/smashgg/support/wiki/Event-Setup) you will be running.  
 
 To setup your brackets:
 
