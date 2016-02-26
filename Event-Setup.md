@@ -17,6 +17,6 @@ Once enabled, events will show up individually in the menu on the left hand side
 ####Detailed Event Setup Topics####
 
 * [[How to add a custom event]]
-* [[Creating and configuring phases]]
+* [[Setting up your brackets]]
 * [[Waves and Stations]]
 * [[Seeding]]
