@@ -18,10 +18,10 @@ Argument   | Example     | Required   | Description
 #### `PhaseConfig`
 Argument   | Example     | Required   | Description
 ---------- | ----------- | ---------- | -----------
-`name`  | `"Pools"`, `"Top 32"`         | Required | Publicly visible name of the phase
-`type`  | `"double_elimination"`        | Required | One of `["round_robin", "double_elimination", "single_elimination"]`
-`pools` | `4` or `PoolConfig` object    | Optional | Either an integer number of pools, [PoolConfig](#poolconfig) object or array of [PoolConfigs](#poolconfig). Defaults to 1.
-`seeds` | array of `SeedConfig` objects | Optional | [SeedConfig](#seedconfig)
+`name`  | `"Pools"`, `"Top 32"`                            | Required | Publicly visible name of the phase
+`type`  | `"double_elimination"`                           | Required | One of `["round_robin", "double_elimination", "single_elimination"]`
+`pools` | `4`, `PoolConfig`, or `[PoolConfig, PoolConfig]` | Optional | Either an integer number of pools, [PoolConfig](#poolconfig) object or array of [PoolConfigs](#poolconfig). Defaults to 1.
+`seeds` | array of `SeedConfig` objects                    | Optional | [SeedConfig](#seedconfig)
 
 #### `PoolConfig`
 Argument   | Example     | Required   | Description
