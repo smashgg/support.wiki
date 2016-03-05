@@ -10,7 +10,8 @@ Argument   | Example     | Required   | Description
 #### `EventConfig`
 Argument   | Example     | Required   | Description
 ---------- | ----------- | ---------- | -----------
-`type`   | `"melee_singles"`              | Required | Any underscore-joined combination of `["melee", "wiiu", "brawl", "64", "pm"]` and `["singles", "doubles"]`.
+`type`   | `"melee_singles"`              | Conditional | Any underscore-joined combination of `["melee", "wiiu", "brawl", "64", "pm"]` and `["singles", "doubles"]`. Required unless `id` is provided.
+`id`     | `10024`                        | Optional | ID of the event
 `skills` | `{1234: 10, 1235: 6}`          | Optional | Optional mapping of participant ID to skill tier. Skill tiers range from 0 to 10 where 10 is the most skilled tier of player. This is used in bracket projections and automatic bracket ordering.
 `phases` | Array of `PhaseConfig` objects | Optional | [PhaseConfig](#phaseconfig)
 
@@ -19,7 +20,7 @@ Argument   | Example     | Required   | Description
 ---------- | ----------- | ---------- | -----------
 `name`  | `"Pools"`, `"Top 32"`         | Required | Publicly visible name of the phase
 `type`  | `"double_elimination"`        | Required | One of `["round_robin", "double_elimination", "single_elimination"]`
-`pools` | `4` or `PoolConfig` object    | Optional | Either an integer number of pools or [PoolConfig](#poolconfig) object. Defaults to 1.
+`pools` | `4` or `PoolConfig` object    | Optional | Either an integer number of pools, [PoolConfig](#poolconfig) object or array of [PoolConfigs](#poolconfig). Defaults to 1.
 `seeds` | array of `SeedConfig` objects | Optional | [SeedConfig](#seedconfig)
 
 #### `PoolConfig`
