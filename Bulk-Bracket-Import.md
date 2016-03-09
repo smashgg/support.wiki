@@ -3,17 +3,18 @@ This endpoint provides a way to quickly set up bracketing and seeding for multip
 
 ## Structure
 #### Top-level
-Argument   | Example     | Required   | Description
----------- | ----------- | ---------- | -----------
-`events` | Array of `EventConfig` objects | Required | [EventConfig](#eventconfig)
+Argument   | Example                        | Required   | Description
+---------- | -----------                    | ---------- | -----------
+`events`   | Array of `EventConfig` objects | Required   | [EventConfig](#eventconfig)
+`partial`  | `true`                         | Optional   | If this is not set (or `false`), then the import will assume that each `EventConfig` is a full representation of an event. This means that any data or relationships not specified in the config is subject to be modified or deleted.
 
 #### `EventConfig`
-Argument   | Example     | Required   | Description
----------- | ----------- | ---------- | -----------
-`type`   | `"melee_singles"`              | Conditional | Any underscore-joined combination of `["melee", "wiiu", "brawl", "64", "pm"]` and `["singles", "doubles"]`. Required unless `id` is provided.
-`id`     | `10024`                        | Optional | ID of the event
-`skills` | `{1234: 10, 1235: 6}`          | Optional | Optional mapping of participant ID to skill tier. Skill tiers range from 0 to 10 where 10 is the most skilled tier of player. This is used in bracket projections and automatic bracket ordering.
-`phases` | Array of `PhaseConfig` objects | Optional | [PhaseConfig](#phaseconfig)
+Argument   | Example                        | Required    | Description
+---------- | -----------                    | ----------  | -----------
+`type`     | `"melee_singles"`              | Conditional | Any underscore-joined combination of `["melee", "wiiu", "brawl", "64", "pm"]` and `["singles", "doubles"]`. Required unless `id` is provided.
+`id`       | `10024`                        | Optional    | ID of the event
+`skills`   | `{1234: 10, 1235: 6}`          | Optional    | Optional mapping of participant ID to skill tier. Skill tiers range from 0 to 10 where 10 is the most skilled tier of player. This is used in bracket projections and automatic bracket ordering.
+`phases`   | Array of `PhaseConfig` objects | Optional    | [PhaseConfig](#phaseconfig)
 
 #### `PhaseConfig`
 Argument   | Example     | Required   | Description
