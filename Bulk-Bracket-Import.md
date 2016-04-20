@@ -12,6 +12,7 @@ Argument   | Example                        | Required   | Description
 Argument   | Example                        | Required    | Description
 ---------- | -----------                    | ----------  | -----------
 `type`     | `"melee_singles"`              | Conditional | Any underscore-joined combination of `["melee", "wiiu", "brawl", "64", "pm"]` and `["singles", "doubles"]`. Required unless `id` is provided.
+`name`     | `Smash Sisters`                | Optional    | Name of the event. If not provided, this will be set to be a display-version of `type`. So "Melee Singles" for the "melee_singles" type
 `id`       | `10024`                        | Optional    | ID of the event
 `skills`   | `{1234: 10, 1235: 6}`          | Optional    | Optional mapping of participant ID to skill tier. Skill tiers range from 0 to 10 where 10 is the most skilled tier of player. This is used in bracket projections and automatic bracket ordering.
 `phases`   | Array of `PhaseConfig` objects | Optional    | [PhaseConfig](#phaseconfig)
