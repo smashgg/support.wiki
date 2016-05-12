@@ -23,7 +23,7 @@ Argument               | Example                                          | Requ
 `name`                 | `"Pools"`, `"Top 32"`                            | Required            | Publicly visible name of the phase
 `type`                 | `"double_elimination"`                           | Required            | One of `["round_robin", "double_elimination", "single_elimination"]`
 `pools`                | `4`, `PoolConfig`, or `[PoolConfig, PoolConfig]` | Optional            | Either an integer number of pools, [PoolConfig](#poolconfig) object or array of [PoolConfigs](#poolconfig). Defaults to 1.
-`losersStartDirection` | `2`                                              | Optional (advanced) | A number between 1 and 4 describing the pattern of dropping people into the losers bracket. See [Loser Start Direction](#losersstartdirection)
+`loserStartDirection` | `2`                                              | Optional (advanced) | A number between 1 and 4 describing the pattern of dropping people into the losers bracket. See [Loser Start Direction](#loserstartdirection)
 `seeds`                | array of `SeedConfig` objects                    | Optional            | [SeedConfig](#seedconfig)
 
 #### `PoolConfig`
@@ -66,7 +66,7 @@ Argument   | Example     | Required   | Description
 `seed`             | `4`       | Optional    | The ordering of this seed within its destination pool. If omitted, this will be assigned based on phase-level seeding.
 `bracket_location` | `1`, `L3` | Optional    | This field gives advanced control of the way seeds are laid out on the bracket. Locations start at 1 at the first player spot of the top match of round 1. So, the first matchup is location 1 vs 2. In double elimination brackets 'W1' and 'L1' can be used to place people directly into the losers side of the bracket. Rounds must have a power of 2 number of players, so any missing location will be filled with a bye. `seed` must also be specified for this field to be used.
 
-#### `LosersStartDirection`
+#### `LoserStartDirection`
 When an entrant loses a match on the winners side of a double elimination bracket, they are dropped
 into losers. The simplest approach to this would be to drop the loser into the equivalently
 positioned spot in losers bracket i.e. the losers of the top match in winners drops into the top
@@ -81,7 +81,7 @@ into the losers bracket alternating between 4 patterns. These patterns are, in o
 
 ![bracket1](https://cloud.githubusercontent.com/assets/1429412/14123196/3c985b52-f5b4-11e5-88f0-3374e2366592.png)
 
-These patterns are always applied in the same order, but depending on the bracket, sometimes it's necessary to change the starting direction. The most common reason for this is if the losers bracket starts with players in it from previous phases. In this case, it may be necessary to change the starting direction in order to prevent rematches from previous phases. To change this, you specify a `losersStartDirection` in `PhaseConfig`. This value is a number between 1 and 4 that corresponds with the above patterns. For example, if the bracket from the image above was given a `losersStartDirection` of `4` (half swap), the bracket would look like this:
+These patterns are always applied in the same order, but depending on the bracket, sometimes it's necessary to change the starting direction. The most common reason for this is if the losers bracket starts with players in it from previous phases. In this case, it may be necessary to change the starting direction in order to prevent rematches from previous phases. To change this, you specify a `loserStartDirection` in `PhaseConfig`. This value is a number between 1 and 4 that corresponds with the above patterns. For example, if the bracket from the image above was given a `loserStartDirection` of `4` (half swap), the bracket would look like this:
 
 ![bracket2](https://cloud.githubusercontent.com/assets/1429412/14123195/3c7bb8f8-f5b4-11e5-8334-412221179de4.png)
 
